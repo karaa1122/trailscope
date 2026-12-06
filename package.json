@@ -17,15 +17,15 @@
     "release": "pnpm -r --filter=./sdks/node/** build && changeset publish"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
+    "@changesets/cli": "3.1.0",
     "@eslint/js": "10.0.1",
-    "@types/node": "26.6.5",
-    "eslint": "10.13.0",
+    "@types/node": "26.6.11",
+    "eslint": "10.16.0",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
-    "prettier": "3.9.10",
+    "globals": "17.15.0",
+    "prettier": "3.10.2",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.74.0",
+    "vitest": "5.1.2"
   }
 }
